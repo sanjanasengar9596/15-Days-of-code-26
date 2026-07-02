@@ -376,3 +376,8 @@ DAY 14-
 https://codeforces.com/problemset/problem/1791/D
 https://codeforces.com/problemset/problem/1744/C
 https://codeforces.com/problemset/problem/1725/B
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------DAY 15-
+https://codeforces.com/problemset/problem/1715/B
+https://codeforces.com/problemset/problem/1704/B
+https://codeforces.com/problemset/problem/1691/B
