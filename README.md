@@ -202,7 +202,7 @@ DAY 12--------------
  LEETCODE 3-https://leetcode.com/submissions/detail/2012542631/
 
  
- WATCHING HTML LECTURE 
+
 
  ---------------------------------------------------------------------------------------------------------------------------------------------------------------
  DAY 13 -----------
@@ -220,7 +220,7 @@ DAY 12--------------
  LEETCODE 4-https://leetcode.com/problems/132-pattern/submissions/ (TLE Brute force)
 
  
- Watched luv babbr lec 31 on recursion 
+
 
  ---------------------------------------------------------------------------------------------------------------------------------------------------------------
  DAY 14----------
@@ -234,15 +234,12 @@ LEETCODE 2-https://leetcode.com/submissions/detail/2014698739/
 LEETCODE 3-https://leetcode.com/submissions/detail/2014732252/
 
 
-Watched luv babbr lec 32 on recursion 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 DAY 15-----------
 LEETCODE 1- https://leetcode.com/submissions/detail/2015665111/
 
 LEETCODE 2 -https://leetcode.com/problems/daily-temperatures/submissions/
-
-Watched luv babbr lec 33 on recursion 
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 DAY 1-
