@@ -389,3 +389,15 @@ https://leetcode.com/problems/transpose-matrix/submissions/2209489174/
 https://leetcode.com/problems/binary-tree-postorder-traversal/submissions/2209496649/
 
 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DAY 2-
+
+Watched and implemented css lecture 
+
+attempted codeforces contest and solved B , got tle in C 
+
+solved leetcode problem
+
+https://leetcode.com/problems/decrypt-the-message/post-solution/?submissionId=2210144973
+
+https://leetcode.com/submissions/detail/2210066195/
