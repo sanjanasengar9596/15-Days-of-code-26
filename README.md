@@ -401,3 +401,14 @@ solved leetcode problem
 https://leetcode.com/problems/decrypt-the-message/post-solution/?submissionId=2210144973
 
 https://leetcode.com/submissions/detail/2210066195/
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DAY 3-
+Watched and implemented css lecture 
+
+https://leetcode.com/problems/k-step-array-simulation/post-solution/?submissionId=2210832557
+
+https://codeforces.com/problemset/problem/1411/B
+
+revised stacks from strivers sheet half
+
