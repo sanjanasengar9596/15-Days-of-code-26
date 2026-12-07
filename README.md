@@ -412,3 +412,14 @@ https://codeforces.com/problemset/problem/1411/B
 
 revised stacks from strivers sheet half
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DAY 4 -
+
+Watched and implemented css lecture , studied flexbox .
+
+solved 3 codechef contest problems , 
+
+1 leetcode problem 
+<img width="643" height="682" alt="image" src="https://github.com/user-attachments/assets/0c2fe69b-cedf-452b-a7dc-c42664af70f1" />
+https://leetcode.com/problems/binary-tree-inorder-traversal/submissions/2211729678/
+
