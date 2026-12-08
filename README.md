@@ -423,3 +423,14 @@ solved 3 codechef contest problems ,
 <img width="643" height="682" alt="image" src="https://github.com/user-attachments/assets/0c2fe69b-cedf-452b-a7dc-c42664af70f1" />
 https://leetcode.com/problems/binary-tree-inorder-traversal/submissions/2211729678/
 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DAY 5-
+Completed html and css lectures 
+
+solved 
+https://leetcode.com/submissions/detail/2212372404/
+
+https://leetcode.com/submissions/detail/2212385236/
+
+trying to implement trees slowly 
+
