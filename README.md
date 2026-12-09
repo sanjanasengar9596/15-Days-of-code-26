@@ -434,3 +434,15 @@ https://leetcode.com/submissions/detail/2212385236/
 
 trying to implement trees slowly 
 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DAY 6 -
+Gave codechef contest (solved 3 )
+
+solved leetcode problems by striver 
+https://leetcode.com/submissions/detail/2213147994/
+https://leetcode.com/submissions/detail/2213187191/
+https://leetcode.com/submissions/detail/2213195224/
+
+Wrote a little bit of html code for portfolio 
+<img width="600" height="878" alt="image" src="https://github.com/user-attachments/assets/27dd873f-48c1-43cb-a62c-6bd8a54a72e3" />
+
