@@ -404,6 +404,7 @@ https://leetcode.com/submissions/detail/2210066195/
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 DAY 3-
+
 Watched and implemented css lecture 
 
 https://leetcode.com/problems/k-step-array-simulation/post-solution/?submissionId=2210832557
@@ -420,14 +421,18 @@ Watched and implemented css lecture , studied flexbox .
 solved 3 codechef contest problems , 
 
 1 leetcode problem 
+
 <img width="643" height="682" alt="image" src="https://github.com/user-attachments/assets/0c2fe69b-cedf-452b-a7dc-c42664af70f1" />
+
 https://leetcode.com/problems/binary-tree-inorder-traversal/submissions/2211729678/
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------
 DAY 5-
+
 Completed html and css lectures 
 
 solved 
+
 https://leetcode.com/submissions/detail/2212372404/
 
 https://leetcode.com/submissions/detail/2212385236/
@@ -435,20 +440,27 @@ https://leetcode.com/submissions/detail/2212385236/
 trying to implement trees slowly 
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 DAY 6 -
 Gave codechef contest (solved 3 )
 
 solved leetcode problems by striver 
 https://leetcode.com/submissions/detail/2213147994/
+
 https://leetcode.com/submissions/detail/2213187191/
+
 https://leetcode.com/submissions/detail/2213195224/
 
 Wrote a little bit of html code for portfolio 
 <img width="600" height="878" alt="image" src="https://github.com/user-attachments/assets/27dd873f-48c1-43cb-a62c-6bd8a54a72e3" />
 
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 DAY 7-
 I was unwell today so i just did a little bit .
+
+Completed the html code for portfolio . 
+
+solved :
 
 https://leetcode.com/submissions/detail/2214028883/
 
