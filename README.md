@@ -446,3 +446,12 @@ https://leetcode.com/submissions/detail/2213195224/
 Wrote a little bit of html code for portfolio 
 <img width="600" height="878" alt="image" src="https://github.com/user-attachments/assets/27dd873f-48c1-43cb-a62c-6bd8a54a72e3" />
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DAY 7-
+I was unwell today so i just did a little bit .
+
+https://leetcode.com/submissions/detail/2214028883/
+
+https://leetcode.com/submissions/detail/2213900041/
+
+this much only , tomorrow i will start java lectures .
