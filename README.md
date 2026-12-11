@@ -467,3 +467,19 @@ https://leetcode.com/submissions/detail/2214028883/
 https://leetcode.com/submissions/detail/2213900041/
 
 this much only , tomorrow i will start java lectures .
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DAY 8-
+
+ did some part of css code for portfolio 
+ 
+ <img width="371" height="832" alt="Screenshot 2026-12-11 224524" src="https://github.com/user-attachments/assets/335c6766-fafc-4697-92a5-bd744b00bbfc" />
+ 
+<img width="317" height="867" alt="Screenshot 2026-12-11 224537" src="https://github.com/user-attachments/assets/2a7c450f-2648-4e0f-8407-993fe134e856" />
+
+<img width="517" height="881" alt="Screenshot 2026-12-11 224554" src="https://github.com/user-attachments/assets/e4f57276-2d76-420b-bb65-2f0ee4367be4" />
+
+<img width="357" height="881" alt="Screenshot 2026-12-11 224606" src="https://github.com/user-attachments/assets/68ed2c5e-f4d3-4dc1-9389-373cc3db9158" />
+
+
+ watched javascript lecture till variables, operators
