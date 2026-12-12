@@ -483,3 +483,8 @@ DAY 8-
 
 
  watched javascript lecture till variables, operators
+
+ -----------------------------------
+
+ DAY 9 
+ Watched js lecture and completed css coding of front page
