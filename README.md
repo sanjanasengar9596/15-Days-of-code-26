@@ -488,3 +488,15 @@ DAY 8-
 
  DAY 9 
  Watched js lecture and completed css coding of front page
+
+ -------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ 
+ DAY 10-
+
+Completed arrays functions of js , doing DOM .
+
+solved :
+
+https://leetcode.com/submissions/detail/2216217904/
+
+ 
