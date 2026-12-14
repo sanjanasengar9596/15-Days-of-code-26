@@ -484,7 +484,7 @@ DAY 8-
 
  watched javascript lecture till variables, operators
 
- -----------------------------------
+ -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
  DAY 9 
  Watched js lecture and completed css coding of front page
@@ -500,3 +500,25 @@ solved :
 https://leetcode.com/submissions/detail/2216217904/
 
  
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+DAY 11-
+
+completed JS full DOM , EVENTS , till objects and classes 
+
+CODEFORCES :https://codeforces.com/contest/2293/my
+
+codechef : 
+
+https://www.codechef.com/DSAMONDAY033/problems/FACHOCO
+
+https://www.codechef.com/DSAMONDAY033/problems/VOCOUNT
+
+https://www.codechef.com/DSAMONDAY033/problems/UNIQRA
+
+leetcode :
+
+https://leetcode.com/submissions/detail/2217101812/
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DAY 12-
