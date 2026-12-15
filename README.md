@@ -371,6 +371,8 @@ https://codeforces.com/problemset/problem/1744/C
 https://codeforces.com/problemset/problem/1725/B
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------DAY 15-
+
+
 https://codeforces.com/problemset/problem/1715/B
 https://codeforces.com/problemset/problem/1704/B
 https://codeforces.com/problemset/problem/1691/B
@@ -522,3 +524,20 @@ https://leetcode.com/submissions/detail/2217101812/
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 DAY 12-
+
+completed js lectures
+
+https://leetcode.com/submissions/detail/2217734530/
+
+https://leetcode.com/submissions/detail/2217678448/
+
+gave cf contest :
+<img width="1051" height="586" alt="Screenshot 2026-12-15 234654" src="https://github.com/user-attachments/assets/5e628cf5-787d-4a83-a602-1809f7cc5247" />
+
+<img width="1020" height="552" alt="Screenshot 2026-12-15 234643" src="https://github.com/user-attachments/assets/81393bb9-70d5-4d3a-8b03-ce0117ee7ef5" />
+
+<img width="1272" height="512" alt="Screenshot 2026-12-15 234634" src="https://github.com/user-attachments/assets/845623f3-bc04-415f-a4af-977743aa6a1c" />
+
+
+
+
