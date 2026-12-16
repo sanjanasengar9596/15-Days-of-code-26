@@ -540,4 +540,19 @@ gave cf contest :
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 DAY 13-
+Solved 
 
+https://leetcode.com/submissions/detail/2218442554/
+
+codechef contest :
+
+<img width="1490" height="658" alt="image" src="https://github.com/user-attachments/assets/9dc3075a-d027-476f-9331-d72d3b28a465" />
+
+<img width="1543" height="692" alt="image" src="https://github.com/user-attachments/assets/4eed9514-d59b-4b35-86cd-69c7906ed60a" />
+
+<img width="1295" height="522" alt="image" src="https://github.com/user-attachments/assets/f7e0c209-7579-4832-91d3-1876609e2b7e" />
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DAY 14-
+
+Doing portfolio css of about section .
