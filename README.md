@@ -555,4 +555,20 @@ codechef contest :
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 DAY 14-
 
-Doing portfolio css of about section .
+Doing portfolio css of about section .I will refine it day by day , i'm sorry it looks very beginner level.
+
+<img width="1597" height="770" alt="Screenshot 2026-12-17 213843" src="https://github.com/user-attachments/assets/1ab8166b-ba17-4854-b791-d444a52fa5e3" />
+
+<img width="977" height="890" alt="Screenshot 2026-12-17 213810" src="https://github.com/user-attachments/assets/a80160d4-426c-4058-bebc-5f1e19edb6b7" />
+
+In dsa , trees is almost over from striver . I will just revise it tomorrow as a whole . Then i will start graphs .
+Did these on leetcode today 
+
+https://leetcode.com/submissions/detail/2219231704/
+
+https://leetcode.com/submissions/detail/2219218347/
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DAY 15 -
+
+Revised trees from striver's sheet . 
