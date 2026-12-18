@@ -572,3 +572,6 @@ https://leetcode.com/submissions/detail/2219218347/
 DAY 15 -
 
 Revised trees from striver's sheet . 
+solved 
+
+https://leetcode.com/problems/maximum-binary-tree/submissions/2220007259/
